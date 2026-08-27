@@ -6,12 +6,12 @@ I'm a developer focused on building **modern, scalable, and intelligent software
 
 I enjoy turning ideas into practical applications by combining **strong programming fundamentals, modern web technologies, and emerging AI capabilities**. My interests span from crafting responsive user experiences to developing backend systems and exploring intelligent applications powered by data and machine learning.
 
-I'm continuously expanding my engineering toolkit, working with technologies across the **frontend, backend, databases, programming, and AI/ML ecosystem**. I value clean code, problem solving, continuous learning, and building solutions that can create real-world impact.
+I'm continuously expanding my engineering toolkit across the **frontend, backend, databases, programming, and AI/ML ecosystem**. I value clean code, problem solving, continuous learning, and building solutions that can create real-world impact.
 
 🎯 **Focus:** AI/ML • Full-Stack Development • Software Engineering • Intelligent Systems
 
 📍 **Based in:** Chennai, India  
-🎓 **Education:** SRM Institute of Science and Technology, Kattankulathur
+🎓 **SRM Institute of Science and Technology, Kattankulathur**
 
 ---
 
@@ -30,19 +30,19 @@ I'm continuously expanding my engineering toolkit, working with technologies acr
 ### 🧠 Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,javascript" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,javascript" alt="Python, C, C++, JavaScript" />
 </p>
 
 ### 🌐 Frontend & Web
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react" alt="Frontend Technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,react" alt="HTML5, CSS3, JavaScript, React" />
 </p>
 
 ### ⚙️ Backend & Database
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend and Database Technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express, MongoDB" />
 </p>
 
 ### 🔬 Areas of Interest
@@ -56,16 +56,19 @@ I'm continuously expanding my engineering toolkit, working with technologies acr
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub at a Glance
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iVedansh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400" height="170" alt="Vedansh's GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=iVedansh&theme=tokyonight&hide_border=true" height="170" alt="Vedansh's GitHub Streak" />
+  <a href="https://github.com/iVedansh?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repositories-View%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Public Repositories" /></a>
+  <a href="https://github.com/iVedansh?tab=followers"><img src="https://img.shields.io/github/followers/iVedansh?style=for-the-badge&logo=github&label=Followers" alt="GitHub Followers" /></a>
+  <a href="https://github.com/iVedansh"><img src="https://img.shields.io/github/stars/iVedansh?style=for-the-badge&logo=github&label=Profile%20Stars" alt="GitHub Stars" /></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iVedansh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" height="170" alt="Most Used Languages" />
+  <b>📈 Follow my repositories and contributions as I continue building and learning.</b>
 </p>
+
+> 💡 **Note:** GitHub's native contribution graph on my profile provides the most accurate activity and contribution history. This section intentionally avoids third-party statistics cards that can become unavailable or display broken images.
 
 ---
 
@@ -95,10 +98,6 @@ I believe the fastest way to grow as an engineer is to keep building, understand
 Building toward a career where intelligent systems and strong software engineering come together to solve real-world problems.
 
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=iVedansh&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
 
 <p align="center">
   <i>🚀 Building today. Learning every day. Engineering for what's next.</i>
